@@ -17,3 +17,8 @@ Technical art: cinematics, VFX, materials, LX and PCG tooling (for environments)
 ## Controls & Notes
 - Move / Look: WASD + Mouse, R key press, ESC on exiting the build gameplay
 - Known issues: Player can walk through blades on spin, no preventative key spamming on button press, player movements do not lock on 2nd cinematic cut scene
+
+##Links 
+Full breakdowns
+- Artstation: https://www.artstation.com/artwork/ndZ39O  
+- Youtube: https://youtu.be/9Ij5fHp45M4 
